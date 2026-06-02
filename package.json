@@ -2,9 +2,11 @@
   "name": "mastra-agent",
   "version": "1.0.0",
   "description": "",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "mastra dev --dir mastra",
+    "build": "mastra build --dir mastra"
   },
   "keywords": [],
   "author": "",
@@ -16,6 +18,7 @@
     "@mastra/loggers": "^1.1.1",
     "@mastra/memory": "^1.20.0",
     "@mastra/observability": "^1.14.0",
+    "@mastra/stagehand": "^0.2.3",
     "mastra": "^1.10.2",
     "zod": "^4.4.3"
   }

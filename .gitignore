@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Package-manager files not used by this npm project
+bun.lock
+bun.lockb
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+!.env*.example
+
+# Mastra build and local runtime state
+.mastra/
+mastra.db
+mastra.db-*
+mastra.duckdb
+mastra.duckdb.*
+mastra/public/*.db
+mastra/public/*.db-*
+mastra/public/*.duckdb
+mastra/public/*.duckdb.*
+
+# Build/test output
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
